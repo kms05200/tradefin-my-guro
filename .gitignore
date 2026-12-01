@@ -35,6 +35,11 @@ data/raw/
 # 다음 날 체크포인트(d2_start 등)·비교 기준(dN_end 등) — files 브랜치에서 받는다
 data/checkpoints/d[2-6]_*
 data/checkpoints/d1_end*
+# 위 파일을 내 작업 폴더로 복사한 사본(workbench/dayN/data/) — 받은 데이터는 사본도 커밋하지 않는다
+# 폴더 자리표시(.gitkeep)와 내가 쓰는 설명서(*.md, 예: 데이터사전.md)는 남긴다
+workbench/day*/data/*
+!workbench/day*/data/.gitkeep
+!workbench/day*/data/*.md
 # Day1 정답 차트·표(정제 150개사 피벗 수치) — 사이트 빌드에서도 빠져 있다(mkdocs.yml exclude_docs)
 docs/assets/day1/
 # 오염 주입 계획·시나리오 역할(사기·오탐 등)·정답 문구가 들어 있는 생성기와 설정 — 코드 공개는 과정 종료 뒤
